@@ -1,0 +1,16 @@
+proof_ran_at=2026-07-15T14:00:12-05:00
+game_path=/home/decimator/.dreamstation/projects/second-dream/game
+
+# Live re-run results (this session)
+structure=PASS  (player, wonder, boxes, walls, ui_feedback, camera)
+smoke=PASS      (FEEDBACK: You found something weird.)
+tscn_load=PASS  (main.tscn loads + instantiates)
+
+# File fingerprints
+main.tscn bytes=12090 sha256=266d61e00872f756be39464e5a02d146aeebe49c257af580cd5c4cbf177cf4b4
+player.gd  bytes=345   sha256=4352c9e97f24779e0f1fa218372790cbe9c30387fd6196461f5e26ad5d09a204
+wonder.gd  bytes=975   sha256=e595bc5051f99004f5c5ff87917e2301fadc8aca36fb9d2e92d154e83afde126
+
+# Git confusion explained
+git_status_for_game=?? game/
+meaning=NEW untracked folder (not "missing", not "failed to write"). Git only says "modified" for files it already tracks.

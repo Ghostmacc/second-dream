@@ -1,0 +1,2 @@
+# Godot 4 ignores empty folders unless a .gdignore or placeholder exists.
+# This file keeps tools/ recognized.
